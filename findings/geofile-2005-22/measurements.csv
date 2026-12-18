@@ -1,0 +1,5 @@
+percentile,cu_cutoff_ppm,total_records,selected_records,spatial_unit,distributed,by_id,shared
+95,131.0,1997,102,recorded position,100,99,10
+95,131.0,1997,102,10 km cell,70,56,27
+99,287.52,1997,20,recorded position,20,20,0
+99,287.52,1997,20,10 km cell,19,17,3
